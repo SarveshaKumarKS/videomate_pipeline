@@ -1,0 +1,27 @@
+# Core
+numpy>=1.23
+pandas>=2.0
+scikit-learn>=1.3
+xgboost>=2.0
+
+# Deep learning / embeddings
+torch>=2.0
+torchaudio>=2.0
+transformers>=4.38
+sentence-transformers>=2.2.2
+
+# Media / I/O helpers
+opencv-python>=4.8
+imageio[ffmpeg]>=2.31
+pillow>=9.5
+pyarrow>=14
+
+# Viz & logging
+matplotlib>=3.7
+seaborn>=0.13
+tensorboard>=2.14
+
+# Utils
+tqdm>=4.66
+joblib>=1.3
+textblob>=0.17.1
